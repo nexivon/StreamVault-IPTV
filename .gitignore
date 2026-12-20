@@ -64,3 +64,7 @@ tmp/gha-artifact-inspect/
 .tmp-inspect/
 translations/
 releases/*.apk
+
+# Local Gradle diagnostics and source snapshots
+/*.log
+/app/src/main/java/com/streamvault/app.zip
